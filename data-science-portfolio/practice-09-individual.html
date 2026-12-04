@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Penguin species classification — individual project · Zhu Qinyi</title>
+<style>
+  :root{
+    --ink:#14171a; --muted:#5b6570; --line:#e3e7eb; --bg:#fbfbfa; --card:#ffffff;
+    --accent:#0f6b5c; --accent-soft:#e6f2ef; --warm:#b4552f;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--ink);
+       font:16px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,"Noto Sans",sans-serif;}
+  a{color:var(--accent);text-decoration:none}
+  a:hover{text-decoration:underline}
+  .wrap{max-width:860px;margin:0 auto;padding:0 24px}
+  header{border-bottom:1px solid var(--line);background:rgba(251,251,250,.92);position:sticky;top:0}
+  .bar{display:flex;align-items:center;justify-content:space-between;height:64px}
+  .brand{font-weight:600}
+  nav a{margin-left:22px;color:var(--muted);font-size:14px}
+  main{padding:56px 0 24px}
+  .badge{display:inline-block;font-size:12px;font-weight:600;letter-spacing:.05em;padding:5px 11px;border-radius:999px;background:var(--accent-soft);color:var(--accent)}
+  h1{font-size:clamp(28px,4.4vw,42px);line-height:1.12;margin:16px 0 12px;letter-spacing:-.02em}
+  .role{color:var(--muted);font-size:15px;margin:0 0 26px}
+  h2{font-size:22px;margin:38px 0 10px;letter-spacing:-.01em}
+  p{margin:0 0 14px}
+  figure{margin:22px 0}
+  figure img{width:100%;height:auto;border:1px solid var(--line);border-radius:10px;background:#fff}
+  figcaption{color:var(--muted);font-size:13px;margin-top:8px}
+  .facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:14px;margin:22px 0}
+  .fact{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px 14px}
+  .fact b{display:block;font-size:18px}
+  .fact span{color:var(--muted);font-size:12.5px}
+  ul{padding-left:20px}
+  li{margin-bottom:6px}
+  blockquote{margin:18px 0;padding:14px 18px;background:#fff;border-left:3px solid var(--warm);border-radius:0 8px 8px 0;color:var(--muted)}
+  code{background:#eef1f3;border-radius:4px;padding:1px 5px;font-size:14px}
+  pre{background:#14171a;color:#e9edf1;padding:16px;border-radius:10px;overflow:auto;font-size:14px}
+  footer{border-top:1px solid var(--line);padding:28px 0 50px;color:var(--muted);font-size:14px;margin-top:40px}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap bar">
+    <div class="brand">Zhu Qinyi</div>
+    <nav><a href="index.html">← Portfolio</a><a href="https://github.com/ZHU-QINYI/data-science-project">Repository</a></nav>
+  </div>
+</header>
+
+<main class="wrap">
+  <span class="badge">Individual project · Practice 09</span>
+  <h1>Can body measurements predict penguin species?</h1>
+  <p class="role">Sole author — question, data, model, figures, README and this page.</p>
+
+  <p>Palmer Archipelago penguins, 344 individuals of three species. The question is whether
+    four cheap measurements — bill length, bill depth, flipper length and body mass — are enough
+    to identify a species, and which of them carries the most information.</p>
+
+  <div class="facts">
+    <div class="fact"><b>98.8% ± 1.1%</b><span>5-fold cross-validated accuracy, logistic regression</span></div>
+    <div class="fact"><b>0.42</b><span>bill-length importance, random forest</span></div>
+    <div class="fact"><b>8 / 342</b><span>misclassified, all Adelie/Chinstrap</span></div>
+  </div>
+
+  <h2>What the data show</h2>
+  <p>The three species occupy almost disjoint regions of the measurement space. Gentoo separates
+    on bill shape alone — a long but notably shallow bill — while Adelie and Chinstrap share a
+    deep bill and are separated mainly by length.</p>
+
+  <figure>
+    <img src="assets/practice09_bill_scatter.png" alt="Bill length versus bill depth for Adelie, Chinstrap and Gentoo">
+    <figcaption>Figure 1. Bill length versus bill depth. Gentoo (green) is separated on bill shape
+      alone; Adelie and Chinstrap share a deep bill.</figcaption>
+  </figure>
+
+  <figure>
+    <img src="assets/practice09_model.png" alt="Out-of-fold confusion matrix and random-forest feature importance">
+    <figcaption>Figure 2. Out-of-fold confusion matrix and feature importance. Every one of the
+      eight errors is an Adelie/Chinstrap confusion.</figcaption>
+  </figure>
+
+  <h2>One limitation</h2>
+  <blockquote>Species and island are almost perfectly aligned in this dataset: Gentoo appears only
+    on Biscoe and Chinstrap only on Dream. A classifier therefore cannot separate “this is a
+    Gentoo” from “this was measured on Biscoe”, so the 98.8% describes these three islands, not
+    penguins in general.</blockquote>
+  <p>A second, smaller issue: 26 of the 68 Chinstrap penguins have a bill length in the 42–48 mm
+    band where Adelie also occurs, and the two species differ by only 0.07 mm in mean bill depth.
+    Both limitations are quantified in the repository README.</p>
+
+  <h2>How to reproduce it</h2>
+  <pre>git clone https://github.com/ZHU-QINYI/data-science-project.git
+cd data-science-project
+pip install -r requirements.txt
+python analysis.py</pre>
+  <p>The script is deterministic (<code>RANDOM_STATE = 42</code>), so re-running it reproduces the
+    reported metrics exactly. The repository also holds the executed notebook, five figures, the
+    CC0 dataset and a README with the full methodology.</p>
+
+  <p><a href="https://github.com/ZHU-QINYI/data-science-project">Repository</a> ·
+     <a href="https://github.com/ZHU-QINYI/data-science-project/blob/main/README.md">README</a> ·
+     <a href="index.html">Back to the portfolio</a></p>
+</main>
+
+<footer>
+  <div class="wrap">© 2026 Zhu Qinyi · CISC7204 Class C · published with GitHub Pages</div>
+</footer>
+</body>
+</html>
