@@ -22,7 +22,7 @@ This is an observational association study on one row per calendar quarter of Ma
 | 4 | Codebook | `CODEBOOK.md`, `outputs/tables/data_dictionary.csv` | Field definitions, sources, transformation rules and a section-to-code map |
 | 5 | Visuals | `outputs/figures/` | Six core figures and five supplementary figures; each core figure is followed in the notebook by a markdown review against Alberto Cairo's five qualities |
 | 6 | Zipped archive | `cisc7204-Class_C-Team_02-FinalProjectArchive.zip` | This whole folder, zipped |
-| 7 | GitHub repository | https://github.com/ZHU-QINYI/My-Data-Science-Portfolio/tree/main/semester-project | Public copy of this archive |
+| 7 | GitHub repository | https://github.com/ZHU-QINYI/CISC7204-Class_C-Team_02-FinalProject | Public copy of this archive |
 
 ## Data sets
 
