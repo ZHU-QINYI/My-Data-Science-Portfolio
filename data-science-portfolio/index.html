@@ -1,9 +1,9 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Zhu Qinyi 鈥?Data Science Portfolio</title>
+<title>Zhu Qinyi — Data Science Portfolio</title>
 <style>
   :root{
     --ink:#14171a; --muted:#5b6570; --line:#e3e7eb; --bg:#fbfbfa; --card:#ffffff;
@@ -77,16 +77,16 @@
 
 <main>
   <div class="wrap hero">
-    <div class="eyebrow">CISC7204 路 Data Science and Data Visualization 路 Class C</div>
+    <div class="eyebrow">CISC7204 · Data Science and Data Visualization · Class C</div>
     <h1>Zhu Qinyi</h1>
-    <p class="lede">I build analyses that someone else can check and re-run 鈥?from public
+    <p class="lede">I build analyses that someone else can check and re-run — from public
       statistics to a documented notebook, a reproducible model and a figure that says one
       clear thing.</p>
     <div class="chips">
-      <span class="chip">Python 路 pandas</span>
+      <span class="chip">Python · pandas</span>
       <span class="chip">scikit-learn</span>
-      <span class="chip">Matplotlib 路 seaborn</span>
-      <span class="chip">Plotly 路 Dash 路 Bokeh</span>
+      <span class="chip">Matplotlib · seaborn</span>
+      <span class="chip">Plotly · Dash · Bokeh</span>
       <span class="chip">Reproducibility</span>
     </div>
     <div class="cta">
@@ -99,36 +99,51 @@
     <div class="wrap">
       <div class="sec-head">
         <h2>Selected work</h2>
-        <div class="sec-note">Two projects 鈥?one group, one individual</div>
+        <div class="sec-note">Two projects — one group, one individual</div>
       </div>
 
       <article class="project">
         <div class="p-head">
           <div>
-            <span class="badge group">Group project 路 Team 02</span>
+            <span class="badge group">Group project · Team 02</span>
             <h3>Trade structure and residential property prices in Macao</h3>
-            <p class="role">My role: <strong>project developer</strong> 鈥?I maintained the notebook
-              and <code>.py</code> workflow and the repository, built the visual layer with
-              pandas/Matplotlib, seaborn, Folium and Plotly/Dash, and kept every script runnable
-              end to end.</p>
+            <p class="role">My role: <strong>project developer</strong> in a six-member team —
+              I maintained the notebook and <code>.py</code> workflow and the repository, built
+              the visual layer with pandas/Matplotlib, seaborn, Folium and Plotly/Dash, and kept
+              every script runnable end to end. The statistical analysis was led by our analyst
+              Xu Xiaoyan; quality review was owned by Lu Mengjie.</p>
           </div>
-          <div><a class="btn" href="https://github.com/ZHU-QINYI/CISC7204-Class_C-Team_02-FinalProject">Repository 鈫?/a></div>
+          <div><a class="btn" href="https://github.com/ZHU-QINYI/CISC7204-Class_C-Team_02-FinalProject">Repository ↗</a></div>
         </div>
 
-        <p><strong>The question.</strong> Which indicators 鈥?goods trade, gaming service exports,
-          or visitor arrivals 鈥?show more stable contemporaneous and lead鈥搇ag associations with
+        <p><strong>What I actually did.</strong></p>
+        <ul class="findings">
+          <li>Repaired the first notebook version (missing outputs and packages), then maintained
+            the one-command runner that executes all 25 code cells with zero errors and exports
+            HTML and Python copies.</li>
+          <li>Downloaded additional official DSEC series and helped build the cleaned quarterly
+            panels, including the transaction-price sensitivity series.</li>
+          <li>Built the six core and five supplementary figures plus the interactive outputs
+            (Plotly explorer, waffle chart, Folium map, Dash dashboard), each reviewed against
+            Alberto Cairo's design qualities.</li>
+          <li>Answered the quality review with clearer variable-caliber notes, a full re-run and
+            repackaged delivery, and produced the presentation deck with guidance from our analyst.</li>
+        </ul>
+
+        <p><strong>The question.</strong> Which indicators — goods trade, gaming service exports,
+          or visitor arrivals — show more stable contemporaneous and lead–lag associations with
           residential prices, and do the correlations observed in levels survive differencing?</p>
 
         <figure>
-          <img src="assets/team02_structure.png" alt="Goods exports, the residential price index and export composition, 2011鈥?026">
+          <img src="assets/team02_structure.png" alt="Goods exports, the residential price index and export composition, 2011–2026">
           <figcaption>Figure 1. Goods exports and the residential price index on a common
             2011Q1=100 base, with the composition of each export total. Goods exports reached a
             record in 2026 while prices stayed below their 2019 peak.</figcaption>
         </figure>
 
         <div class="facts">
-          <div class="fact"><b>62</b><span>quarters of DSEC data, 2011Q1鈥?026Q2</span></div>
-          <div class="fact"><b>+0.652 鈫?鈭?.007</b><span>goods exports vs price correlation in logs, before and after differencing</span></div>
+          <div class="fact"><b>62</b><span>quarters of DSEC data, 2011Q1–2026Q2</span></div>
+          <div class="fact"><b>+0.652 → −0.007</b><span>goods exports vs price correlation in logs, before and after differencing</span></div>
           <div class="fact"><b>14</b><span>quarters in the chronological holdout</span></div>
         </div>
 
@@ -136,8 +151,8 @@
           <li>Most of the level correlation is a shared trend, not a quarter-to-quarter
             relationship.</li>
           <li>Service proxies do not clearly beat goods exports in the cross-correlations, so the
-            鈥渟ervices strong, goods weak鈥?expectation is not supported.</li>
-          <li>The association is not stable: +0.688 in 2015鈥?019, 鈭?.589 in 2023Q1鈥?026Q2.</li>
+            “services strong, goods weak” expectation is not supported.</li>
+          <li>The association is not stable: +0.688 in 2015–2019, −0.589 in 2023Q1–2026Q2.</li>
         </ul>
 
         <p class="role"><strong>One limitation.</strong> Observational, 62 quarters, and goods trade
@@ -153,16 +168,16 @@
       <article class="project">
         <div class="p-head">
           <div>
-            <span class="badge individual">Individual project 路 Practice 09</span>
+            <span class="badge individual">Individual project · Practice 09</span>
             <h3>Can body measurements predict penguin species?</h3>
-            <p class="role">My role: <strong>sole author</strong> 鈥?question, data, model,
+            <p class="role">My role: <strong>sole author</strong> — question, data, model,
               figures, README and the published page.</p>
           </div>
-          <div><a class="btn" href="https://github.com/ZHU-QINYI/data-science-project">Repository 鈫?/a></div>
+          <div><a class="btn" href="https://github.com/ZHU-QINYI/data-science-project">Repository ↗</a></div>
         </div>
 
         <p><strong>The question.</strong> Given only a penguin's bill length, bill depth, flipper
-          length and body mass, can we identify its species 鈥?and which measurement carries the
+          length and body mass, can we identify its species — and which measurement carries the
           most information?</p>
 
         <figure>
@@ -172,7 +187,7 @@
         </figure>
 
         <div class="facts">
-          <div class="fact"><b>98.8% 卤 1.1%</b><span>5-fold cross-validated accuracy, logistic regression</span></div>
+          <div class="fact"><b>98.8% ± 1.1%</b><span>5-fold cross-validated accuracy, logistic regression</span></div>
           <div class="fact"><b>0.42</b><span>bill-length importance in the random forest</span></div>
           <div class="fact"><b>8 / 342</b><span>misclassified individuals, all Adelie/Chinstrap</span></div>
         </div>
@@ -181,7 +196,7 @@
           <li>Four cheap measurements identify species almost perfectly on this dataset.</li>
           <li>Bill length is the most informative feature, then flipper length.</li>
           <li>Species and island are almost perfectly aligned, so the accuracy describes these
-            islands rather than penguins in general 鈥?the limitation the README quantifies.</li>
+            islands rather than penguins in general — the limitation the README quantifies.</li>
         </ul>
 
         <div class="links">
@@ -200,8 +215,8 @@
         fits the question, and being explicit about what the data cannot support. I document
         everything so that a reader can reproduce it.</p>
       <div class="grid">
-        <div class="box"><h4>Analysis</h4><ul><li>pandas, NumPy 鈥?cleaning, joins, derived features</li><li>Exploratory analysis and descriptive statistics</li><li>Time-series alignment and correlation</li></ul></div>
-        <div class="box"><h4>Modelling</h4><ul><li>scikit-learn 鈥?regression, regularisation, cross-validation</li><li>statsmodels 鈥?HAC intervals, diagnostics</li><li>Chronological holdout evaluation</li></ul></div>
+        <div class="box"><h4>Analysis</h4><ul><li>pandas, NumPy — cleaning, joins, derived features</li><li>Exploratory analysis and descriptive statistics</li><li>Time-series alignment and correlation</li></ul></div>
+        <div class="box"><h4>Modelling</h4><ul><li>scikit-learn — regression, regularisation, cross-validation</li><li>statsmodels — HAC intervals, diagnostics</li><li>Chronological holdout evaluation</li></ul></div>
         <div class="box"><h4>Visualisation</h4><ul><li>Matplotlib and seaborn</li><li>Plotly, Dash and Bokeh</li><li>Folium maps</li></ul></div>
         <div class="box"><h4>Reproducibility</h4><ul><li>Git and GitHub, pinned requirements</li><li>Executed notebooks, fixed random seeds</li><li>GitHub Pages publishing</li></ul></div>
       </div>
@@ -223,10 +238,9 @@
 
 <footer>
   <div class="wrap footer-row">
-    <div>漏 2026 Zhu Qinyi 路 CISC7204 Class C</div>
+    <div>© 2026 Zhu Qinyi · CISC7204 Class C</div>
     <div>Built as a static page and published with GitHub Pages.</div>
   </div>
 </footer>
 </body>
 </html>
-
