@@ -176,6 +176,19 @@
           <div><a class="btn" href="https://github.com/ZHU-QINYI/data-science-project">Repository ↗</a></div>
         </div>
 
+        <p><strong>What I actually did.</strong></p>
+        <ul class="findings">
+          <li>Wrote the cleaning script and the executed notebook, pinned the requirements and
+            fixed the random seed, so the whole analysis re-runs from the raw CSV.</li>
+          <li>Built five figures; the two shown here and on the project page are the bill-shape
+            scatter and the model diagnostics (confusion matrix and feature importance).</li>
+          <li>Compared a scaled logistic regression with a random forest under 5-fold
+            cross-validation, and reported the cross-validated accuracy instead of the
+            flattering 100% held-out score.</li>
+          <li>Wrote the README with the CC0 licence, the method, the findings and the
+            limitation, and published the page with GitHub Pages.</li>
+        </ul>
+
         <p><strong>The question.</strong> Given only a penguin's bill length, bill depth, flipper
           length and body mass, can we identify its species — and which measurement carries the
           most information?</p>
@@ -198,6 +211,12 @@
           <li>Species and island are almost perfectly aligned, so the accuracy describes these
             islands rather than penguins in general — the limitation the README quantifies.</li>
         </ul>
+
+        <figure>
+          <img src="assets/practice09_model.png" alt="Out-of-fold confusion matrix and random-forest feature importance">
+          <figcaption>Figure 3. Model diagnostics: only 8 of 342 individuals are misclassified, and
+            every error is an Adelie/Chinstrap confusion.</figcaption>
+        </figure>
 
         <div class="links">
           <a class="btn" href="https://github.com/ZHU-QINYI/data-science-project">Code and README</a>
