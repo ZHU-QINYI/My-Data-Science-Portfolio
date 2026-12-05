@@ -57,6 +57,11 @@
   .box{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:18px}
   .box h4{margin:0 0 8px;font-size:14px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
   .box ul{margin:0;padding-left:18px}
+
+  .gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:18px;margin-top:26px}
+  .gallery figure{margin:0}
+  .gallery img{width:100%;height:auto;border:1px solid var(--line);border-radius:10px;background:#fff}
+  .gallery figcaption{color:var(--muted);font-size:13px;margin-top:8px}
   footer{padding:40px 0 60px;color:var(--muted);font-size:14px}
   .footer-row{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
   @media (max-width:640px){ .hero{padding:48px 0 36px} .project{padding:18px} }
@@ -223,6 +228,30 @@
           <a class="btn" href="practice-09-individual.html">Full project page</a>
         </div>
       </article>
+    </div>
+  </section>
+
+
+  <section id="outputs">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>Selected outputs</h2>
+        <div class="sec-note">The interactive layer of the Team 02 project</div>
+      </div>
+      <div class="gallery">
+        <figure>
+          <img src="assets/team02_plotly.png" alt="Plotly explorer: residential price index and goods exports, rebased to 2011Q1">
+          <figcaption>Plotly explorer — pick a trade series and read the rebased quarterly path; the range slider zooms to any sub-period.</figcaption>
+        </figure>
+        <figure>
+          <img src="assets/team02_dash.png" alt="Dash dashboard: price index against the selected service proxy">
+          <figcaption>Dash dashboard — the dropdown switches between gaming exports and visitor arrivals; the chart redraws against the price index.</figcaption>
+        </figure>
+        <figure>
+          <img src="assets/team02_folium.png" alt="Folium map of Macao with the study location marked">
+          <figcaption>Folium map — the study location, with the latest-quarter indicators in the marker popup.</figcaption>
+        </figure>
+      </div>
     </div>
   </section>
 
